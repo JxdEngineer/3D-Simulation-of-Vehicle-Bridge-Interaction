@@ -10,6 +10,6 @@ The bridge should be modelled with Ansys software. Then use scripts in the 'read
 
 If you use this code in your academic work or any work with publicly available reports, please cite our paper.
 
-Author: JIAN Xudong, Tongji University, Department of Bridge Engineering. Now: Postdoctoral Researcher at the Singapore-ETH Centre.
+Author: JIAN Xudong, Tongji University, Department of Bridge Engineering. Now: Postdoctoral Researcher at ETH Zurich.
 
-Please contact xudong.jian@sec.ethz.ch if you have any questions
+Please contact xudong.jian@ibk.baug.ethz.ch if you have any questions
